@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <title>RunUFV Neo – Futuristic Fitness & Community Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="RunUFV Neo – a futuristic fun-run platform that blends community, fitness, and ethical technology. Experience a premium 2025 landing page with smooth animations and interactions." />
+        <link rel="stylesheet" href="styles.css">
+
+      </head>
+<body>
+
+  <!-- Floating background blobs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <div class="logo-mark"><span>R</span></div>
+        <div class="nav-title">RunUFV Neo</div>
+      </div>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#features">App Features</a></li>
+          <li><a href="#experience">Saturday Run</a></li>
+          <li><a href="#theories">9.5 Theories</a></li>
+          <li><a href="#compare">Why Not Traditional Apps?</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#signup">Sign Up</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme toggle -->
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark mode">
+          <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2.5M12 19.5V22M4.22 4.22 5.64 5.64M18.36 18.36l1.42 1.42M2 12h2.5M19.5 12H22M4.22 19.78 5.64 18.36M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile menu toggle -->
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <!-- Desktop CTA -->
+        <button class="nav-cta" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'})">
+          Join RunUFV Neo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: ADVISE THE COMMUNITY ABOUT THE PROJECT ------------>
+  <section id="hero" class="hero">
+    <div class="wrapper">
+      <div class="hero-inner reveal reveal-slow">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="dot"></span>
+            CIS 485 · Ethical IS Project · Concept App
+          </div>
+          <h1 class="hero-title">
+            RunUFV Neo: a non-profit Saturday run app designed with <span class="highlight">9.5 ethical theories</span>.
+          </h1>
+          <p class="hero-subtitle">
+            This website advises the UFV community about our upcoming project: a <strong>student-first,
+            non-profit Saturday fun-run APP</strong> built with David Eby’s donation. Every screen and feature
+            has been checked against the course’s 9.5 theories so that RunUFV Neo is more ethical than a
+            traditional exercise, fundraising, or student-life app.
+          </p>
+
+          <div class="hero-metadata">
+            <span><strong>Project stage:</strong> class concept &amp; prototype</span>
+            <span><strong>Goal:</strong> healthier students + fair funding</span>
+            <span><strong>Ethics lens:</strong> all 9.5 theories from Week 10</span>
+          </div>
+
+          <div class="hero-buttons">
+            <button class="btn-main" onclick="document.getElementById('compare').scrollIntoView({behavior:'smooth'})">
+              See why it beats traditional apps
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+
+            <button class="btn-ghost" onclick="document.getElementById('theories').scrollIntoView({behavior:'smooth'})">
+              Explore the 9.5 ethical theories
+            </button>
+          </div>
+
+          <div class="hero-metadata secondary">
+            <span>• This is a concept site for a CIS 485 assignment.</span>
+            <span>• No real sign-ups or payments are processed.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <article class="hero-card">
+            <div class="hero-card-header">
+              <span class="badge-soft">Upcoming Project</span>
+              <span class="pill">RunUFV Neo · Non-profit</span>
+            </div>
+
+            <div class="hero-card-main">
+              <div class="hero-metric">
+                <strong>52</strong>
+                <span>Saturday runs per year</span>
+              </div>
+              <div class="sparkline">
+                <div class="sparkline-line"></div>
+                <div class="sparkline-glow"></div>
+              </div>
+            </div>
+
+            <div class="hero-card-footer">
+              <div>
+                <span class="status-chip">
+                  <span class="status-dot"></span>
+                  “What if a government-funded app genuinely served UFV students?”
+                </span>
+              </div>
+              <div>
+                <span>All surplus funds: <strong>back to UFV students &amp; wellness</strong>.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT OVERVIEW (CLEAR ADVICE TO COMMUNITY) ------------>
+  <section id="overview">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Project Brief</div>
+        <h2>What RunUFV Neo is, and what the community should know.</h2>
+        <p>
+          This section advises students, staff, and community members about the upcoming concept project so
+          they can decide if they would support or join it.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-text reveal">
+          <div class="about-highlight">
+            <strong>What is RunUFV Neo?</strong>
+            <ul style="margin-left:1rem;font-size:0.9rem;color:var(--text-muted);">
+              <li>A proposed <strong>non-profit Saturday fun-run app</strong> for UFV.</li>
+              <li>Uses <strong>David Eby’s donation</strong> to build something that clearly benefits students.</li>
+              <li>Focuses on <strong>physical health, mental health, and financial support</strong> for students.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about-aside reveal">
+          <div class="about-highlight">
+            <strong>How would it work in real life?</strong>
+            <ul style="margin-left:1rem;font-size:0.9rem;color:var(--text-muted);">
+              <li>UFV partners with Student Life, Athletics, and community sponsors.</li>
+              <li>Saturday runs happen at Abbotsford &amp; Chilliwack, with routes for different abilities.</li>
+              <li>Sponsors and donors add money to a <strong>transparent wallet</strong> that funds bursaries and wellness projects.</li>
+              <li>Governance policies apply the <strong>9.5 theories</strong> to protect rights and fairness.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP FEATURES (PROJECT DELIVERABLE: WHAT THE APP DOES) -->
+  <section id="features">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">App Features</div>
+        <h2>How the RunUFV Neo app actually works.</h2>
+        <p>
+          These features come from our project deliverables. Together they create a simple but
+          powerful experience that helps UFV students, staff, alumni, and the community — not
+          investors or external corporations.
+        </p>
+      </div>
+
+      <div class="features-grid" id="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🏃</div>
+          <h3>Saturday Run Engine</h3>
+          <p>
+            The app auto-schedules 52 Saturday fun-runs per year, with routes, pace options, and
+            reminders. Users can sign up for each run with one tap and see weather and accessibility notes.
+          </p>
+          <div class="feature-meta">
+            <span>Habit-building</span>
+            <span>All skill levels welcome</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Smart Tracking (Optional)</h3>
+          <p>
+            Users can connect their phone or watch to track distance and streaks. Data is stored
+            minimally and never sold — our ethical egoism and duty-based rules make sure self-interest
+            never becomes exploitation.
+          </p>
+          <div class="feature-meta">
+            <span>Opt-in health data</span>
+            <span>Export + delete options</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">👥</div>
+          <h3>Social Circles &amp; Teams</h3>
+          <p>
+            Students create “Run Circles” by program, club, or residence. Leaderboards focus on
+            consistency and support (showing up, inviting others, cheering), not just speed.
+          </p>
+          <div class="feature-meta">
+            <span>Care &amp; relationships</span>
+            <span>Anti-toxic competition</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Community Challenges</h3>
+          <p>
+            Example: “If our circle hits 200 km this month, we donate $50 to the UFV emergency
+            fund.” Clear limits avoid gambling dynamics and keep the focus on fair, shared wellbeing.
+          </p>
+          <div class="feature-meta">
+            <span>Motivation, not gambling</span>
+            <span>Fair rules for everyone</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💚</div>
+          <h3>Non-Profit Wallet</h3>
+          <p>
+            Sponsorships and donations (including David Eby’s seed money) flow into a transparent
+            wallet. Students can see how much goes to bursaries, wellness, and clubs, and can vote on priorities.
+          </p>
+          <div class="feature-meta">
+            <span>Social contract in action</span>
+            <span>Rawls-style fairness</span>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🔐</div>
+          <h3>Ethical Data Controls</h3>
+          <p>
+            Clear settings let users decide: private runs, friends-only, or public challenges.
+            No dark patterns, no auto-sharing — just honest choices respecting different cultural and personal values.
+          </p>
+          <div class="feature-meta">
+            <span>Respect for rights</span>
+            <span>Relativism &amp; virtue</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE: WHAT A SATURDAY LOOKS LIKE ----------------->
+  <section id="experience">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Saturday Experience</div>
+        <h2>One Saturday run, many kinds of impact.</h2>
+        <p>
+          This section visualizes our prototype screens and the flow a user would see on the app:
+          sign-up, run, and impact on the non-profit wallet.
+        </p>
+      </div>
+
+      <div class="showcase">
+        <div class="showcase-main reveal reveal-slow">
+          <h3>Saturday Fun-Run Control Center</h3>
+          <p>
+            Users see this dashboard inside the app: today’s run details, their current streak, and
+            how their runs help fill the UFV non-profit wallet. While they focus on running,
+            the 9.5 theories quietly protect fairness, privacy, and transparency in the background.
+          </p>
+
+          <div class="device-frame">
+            <div class="device-main">
+              <div class="device-overlay">
+                <div class="device-top">
+                  <span>UFV · RunUFV Neo</span>
+                  <span class="pill-small">Saturday · 09:30</span>
+                </div>
+
+                <div>
+                  <div class="device-calendar">
+                    <span>Mon</span><span>Tue</span>
+                    <span class="active">Sat</span><span>Sun</span>
+                    <span>Mon</span><span>Tue</span><span>Sat</span><span>Sun</span>
+                  </div>
+                  <div class="progress-bar">
+                    <span></span>
+                  </div>
+                </div>
+
+                <div class="device-bottom">
+                  <div>
+                    Weekly participants<br /><strong>428 runners</strong>
+                  </div>
+                  <div>
+                    Wallet raised this term<br /><strong>$3,240</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="device-side">
+              <ul>
+                <li><span>Avg. distance</span><span>4.8 km</span></li>
+                <li><span>Median pace</span><span>6:24 /km</span></li>
+                <li><span>Run circles</span><span>18 active</span></li>
+                <li><span>New signups</span><span>+42 this week</span></li>
+              </ul>
+              <footer>
+                Utilitarian ideas measure overall wellbeing; social contract and Rawls’ theory
+                make sure the wallet helps those who need it most.
+              </footer>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9.5 THEORIES (CORE DELIVERABLE) ------------------------->
+  <section id="theories">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">9.5 Ethical Theories</div>
+        <h2>How each theory shapes RunUFV Neo.</h2>
+      
+        <p>
+          The slide in class listed <strong>1–9 plus 8b</strong>. Below, each theory is matched with
+          a concrete design choice in our app. This is how we argue that RunUFV Neo is ethical and
+          better than a traditional exercise or fundraising app.
+        </p>
+      </div>
+
+      <div class="about-highlights reveal reveal-slow">
+        <div class="about-highlight">
+          <strong>1. Subjective Relativism</strong><br />
+          <span>Idea:</span> each person decides what is right for themselves.<br />
+          <span>In the app:</span> users can choose private runs, low-pressure goals, and whether
+          to share any data at all, respecting personal comfort and boundaries.
+        </div>
+
+        <div class="about-highlight">
+          <strong>2. Cultural Relativism</strong><br />
+          <span>Idea:</span> right and wrong depend on the society and context.<br />
+          <span>In the app:</span> wording, images, and events are tuned to the Fraser Valley and
+          UFV culture — commuter students, diverse backgrounds, and political skepticism are all
+          taken seriously instead of ignored.
+        </div>
+
+        <div class="about-highlight">
+          <strong>3. Divine Command</strong><br />
+          <span>Idea:</span> moral rules come from God or a Creator.<br />
+          <span>In the app:</span> we avoid mocking or exploiting religion. Volunteer options and
+          community-service goals let religious and spiritual users connect health with service
+          without forcing beliefs on anyone.
+        </div>
+
+        <div class="about-highlight">
+          <strong>4. Ethical Egoism</strong><br />
+          <span>Idea:</span> people naturally care about their own self-interest.<br />
+          <span>In the app:</span> badges, streaks, and health stats reward individuals, but are
+          limited so self-interest still lines up with community wellbeing (no pay-to-win or
+          gambling-style features).
+        </div>
+
+        <div class="about-highlight">
+          <strong>5. Kantianism (Duty-based)</strong><br />
+          <span>Idea:</span> do the right thing because it is your duty, not for rewards.<br />
+          <span>In the app:</span> we have clear rules: no data selling, no deceptive consent boxes,
+          and honest explanations of risk. UFV has a duty to treat runners as ends in themselves,
+          not just statistics.
+        </div>
+
+        <div class="about-highlight">
+          <strong>6. Act Utilitarianism</strong><br />
+          <span>Idea:</span> judge each action by how much happiness it produces.<br />
+          <span>In the app:</span> we ask, “Does this single feature (e.g., a notification, a
+          challenge) actually make people better off this week?” If not, we re-design or remove it.
+        </div>
+
+        <div class="about-highlight">
+          <strong>7. Rule Utilitarianism</strong><br />
+          <span>Idea:</span> follow rules that generally produce the most happiness.<br />
+          <span>In the app:</span> we adopt rules like “runs must be accessible,” “wallet reports
+          must be public,” and “no algorithm can quietly shame people for missing a week.”
+        </div>
+
+        <div class="about-highlight">
+          <strong>8a. Social Contract Theory</strong><br />
+          <span>Idea:</span> morality is an agreement between people and institutions.<br />
+          <span>In the app:</span> UFV, sponsors, and runners agree on clear terms: if people give
+          time, data, and energy, the institution must explain where money and data go each year.
+        </div>
+
+        <div class="about-highlight">
+          <strong>8b. Rawls’ Theory of Justice (the “0.5”)</strong><br />
+          <span>Idea:</span> design systems as if you did not know whether you would be rich or poor.<br />
+          <span>In the app:</span> wallet rules favour students in financial stress, not just
+          already-privileged groups. We ask, “Would this still seem fair if I were the most
+          struggling student at UFV?”
+        </div>
+
+        <div class="about-highlight">
+          <strong>9. Virtue Ethics</strong><br />
+          <span>Idea:</span> focus on character traits like honesty, courage, and fairness.<br />
+          <span>In the app:</span> achievements celebrate traits like consistency, kindness, and
+          honesty (e.g., logging real efforts, encouraging others) instead of only speed or body
+          shape.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE WITH TRADITIONAL UFV APPS ----------------------->
+  <section id="compare">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Why This App</div>
+        <h2>Why RunUFV Neo is more ethical than traditional apps.</h2>
+        <p>
+          The assignment asks us to argue that our APP is <strong>better to use</strong> than a traditional exercise,
+          fundraising, or student-life endeavour. Here we apply the 9.5 theories directly to that comparison.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-text reveal">
+          <div class="about-highlight">
+            <strong>Typical UFV-style or commercial apps</strong>
+            <ul style="margin-left:1rem;font-size:0.9rem;color:var(--text-muted);">
+              <li>Focus on sign-ups and marketing metrics more than real wellbeing (weak utilitarian outcomes).</li>
+              <li>Hide where donation money goes; students rarely see a clear social contract or justice plan.</li>
+              <li>Use addictive notifications or dark patterns that treat users as means, not ends (fails Kantianism).</li>
+              <li>Often assume one “right way” to be fit, ignoring cultural and individual differences (ignores relativisms).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about-aside reveal">
+          <div class="about-highlight">
+            <strong>RunUFV Neo under the 9.5 theories</strong>
+            <ul style="margin-left:1rem;font-size:0.9rem;color:var(--text-muted);">
+              <li><strong>Relativisms:</strong> lets individuals and cultures choose how public, intense, or low-key their runs are.</li>
+              <li><strong>Divine command &amp; virtue:</strong> makes space for service and character, not only performance.</li>
+              <li><strong>Egoism + utilitarianism:</strong> aligns personal wins (health, fun, pride) with community good (wallet, bursaries).</li>
+              <li><strong>Kant &amp; rights:</strong> clear, honest consent and no selling of data.</li>
+              <li><strong>Social contract &amp; Rawls:</strong> transparent reports and rules that favour those with the least advantages.</li>
+              <li>Overall result: a <strong>non-profit, student-centred system</strong> that can honestly claim to be more ethical to use.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO PITCH --------------------------------------------->
+  <section id="video">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Video</div>
+        <h2>RunUFV Neo – pitch to a skeptical campus.</h2>
+        <p>
+          In class, this is where we play our short promo video that sells the app’s benefits and
+          explains how ethics were built in from day one.
+        </p>
+      </div>
+
+      <div class="reveal reveal-slow" style="max-width:800px;margin:0 auto;">
+        <!-- Replace VIDEO_ID_HERE with your YouTube or MP4 link -->
+        <div style="position:relative;padding-bottom:56.25%;height:0;border-radius:24px;overflow:hidden;border:1px solid var(--border-subtle);box-shadow:var(--shadow-soft);">
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID_HERE"
+            title="RunUFV Neo Pitch Video"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGN UP SECTION (ASSIGNMENT REQUIREMENT) ---------------->
+  <section id="signup">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Sign Up</div>
+        <h2>Imagine joining the first year of RunUFV Neo.</h2>
+        <p>
+          In a real pilot, this screen would be inside the app or on the official UFV site. For
+          our project, it shows what sign-up could look like and how we would communicate ethically.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p>
+            Joining means weekly invites, access to your run circles, and updates about how the
+            non-profit wallet supports students. Under the social contract and Rawls, you would
+            also receive simple, honest reports on how funds are used.
+          </p>
+          <ul>
+            <li>✅ Free for UFV students and community members.</li>
+            <li>✅ You choose how much data to share and can delete it.</li>
+            <li>✅ Regular transparency reports from the wallet.</li>
+          </ul>
+        </div>
+
+        <div class="contact-card reveal reveal-slow">
+          <form id="signup-form" novalidate>
+            <div class="form-field">
+              <label for="signup-name">Name</label>
+              <input id="signup-name" name="signup-name" type="text" placeholder="Your full name" required />
+              <div class="error-text">Please enter your name.</div>
+            </div>
+
+            <div class="form-field">
+              <label for="signup-role">Role at UFV</label>
+              <input id="signup-role" name="signup-role" type="text"
+                     placeholder="Student, staff, alumni, community member..." required />
+              <div class="error-text">Please enter your role.</div>
+            </div>
+
+            <div class="form-field">
+              <label for="signup-email">Email</label>
+              <input id="signup-email" name="signup-email" type="email" placeholder="you@ufv.ca" required />
+              <div class="error-text">Please enter a valid email.</div>
+            </div>
+
+            <button type="submit" class="contact-submit">
+              Sign me up (concept only)
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+
+            <div class="form-success" id="signup-success">
+              ✅ Thanks! In a real deployment, this would reserve your spot and send you details.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ----------------------------------------------------->
+  <section id="faq">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2>Questions a skeptical UFV community might ask.</h2>
+        <p>
+          These answers use the 9.5 theories to support our argument that RunUFV Neo is more
+          ethical than a typical exercise/fundraising/student-life app.
+        </p>
+      </div>
+
+      <div class="faq-grid">
+        <article class="faq-item">
+          <header class="faq-header">
+            <h3 class="faq-question">Is this just another app trying to profit from students?</h3>
+            <div class="faq-toggle-icon">+</div>
+          </header>
+          <div class="faq-body">
+            No. RunUFV Neo is explicitly non-profit. Students do not pay, data is not sold, and any
+            surplus from sponsorships is put into UFV-controlled funds for bursaries, emergency
+            grants, and student-life projects, guided by justice, Rawls, and virtue ethics.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <header class="faq-header">
+            <h3 class="faq-question">Where does David Eby’s donation actually go?</h3>
+            <div class="faq-toggle-icon">+</div>
+          </header>
+          <div class="faq-body">
+            In our concept, his donation covers development and launch costs. After that, funds
+            flow into the non-profit wallet overseen by a UFV governance group that includes
+            students. Annual reports publicly show how money is allocated, honouring social
+            contract and Rawls’ fairness principles.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <header class="faq-header">
+            <h3 class="faq-question">Do I have to share my runs publicly?</h3>
+            <div class="faq-toggle-icon">+</div>
+          </header>
+          <div class="faq-body">
+            No. All social features are opt-in. You can track runs privately, share only with
+            friends, or join public leaderboards. Subjective relativism and rights theory require
+            meaningful, reversible choices that respect different comfort levels.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <header class="faq-header">
+            <h3 class="faq-question">How does this app reflect the Fraser Valley context?</h3>
+            <div class="faq-toggle-icon">+</div>
+          </header>
+          <div class="faq-body">
+            Cultural relativism reminds us that UFV is in a federal Conservative region with
+            skepticism toward government and tech. Our design responds by making transparency,
+            community governance, and local impact central to how RunUFV Neo works.
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH / EXTRA RESOURCES ----------------------------->
+  <section id="research">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Research &amp; References</div>
+        <h2>Theory and IS sources behind RunUFV Neo.</h2>
+        <p>
+          These are the kinds of resources we used when designing the app. They also support the
+          “extra resources / references” part of the marking rubric.
+        </p>
+      </div>
+
+      <div class="about-highlights reveal reveal-slow">
+        <div class="about-highlight">
+          <strong>Ethics</strong>
+          <ul style="margin-left:1rem;font-size:0.86rem;color:var(--text-muted);">
+            <li>Course textbook and slides on subjective and cultural relativism, divine command, egoism, Kant, utilitarianism, social contract, Rawls, and virtue ethics.</li>
+            <li>Readings on ethics in information systems and non-profit technology projects.</li>
+          </ul>
+        </div>
+        <div class="about-highlight">
+          <strong>Technology &amp; apps</strong>
+          <ul style="margin-left:1rem;font-size:0.86rem;color:var(--text-muted);">
+            <li>Research on fitness apps and behaviour change.</li>
+            <li>Studies on dark patterns and persuasive design in mobile apps.</li>
+            <li>Case studies of community-based, non-profit fundraising platforms.</li>
+          </ul>
+        </div>
+        <div class="about-highlight">
+          <strong>UFV &amp; Fraser Valley context</strong>
+          <ul style="margin-left:1rem;font-size:0.86rem;color:var(--text-muted);">
+            <li>UFV reports on student financial stress and mental health.</li>
+            <li>Local news on David Eby and regional political attitudes.</li>
+            <li>Community data on physical activity and wellness in the Fraser Valley.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT ------------------------------------------------->
+  <section id="contact">
+    <div class="wrapper">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Contact</div>
+        <h2>If this app became real, who should we talk to?</h2>
+        <p>
+          Use this form to simulate messages from UFV departments, student groups, or sponsors.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p>
+            A real deployment would list UFV Student Life, the RunUFV Neo governance committee, and
+            technical contacts here. For now, this shows that the project thought through ongoing
+            communication and accountability.
+          </p>
+          <ul>
+            <li>📍 UFV Abbotsford &amp; Chilliwack campuses · Fraser Valley</li>
+            <li>📧 runufv-concept@ufv.ca (demo address)</li>
+            <li>🕒 Imagined response time: 1–3 business days</li>
+          </ul>
+        </div>
+
+        <div class="contact-card reveal reveal-slow">
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <div class="error-text">Please enter your name.</div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@ufv.ca" required />
+              <div class="error-text">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-field">
+              <label for="type">You are a...</label>
+              <input id="type" name="type" type="text"
+                     placeholder="Student, staff, sponsor, community member..." required />
+              <div class="error-text">Please describe your connection to UFV.</div>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4"
+                        placeholder="Share your idea, concern, or question about RunUFV Neo..."
+                        required></textarea>
+              <div class="error-text">Please include a short message.</div>
+            </div>
+
+            <button type="submit" class="contact-submit">
+              Send demo message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+
+            <div class="form-success" id="form-success">
+              ✅ Thanks! In a real pilot, this would route to the RunUFV Neo team.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -------------------------------------------------->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2025 RunUFV Neo · Concept website for CIS 485 ethics &amp; IS project.</p>
+      <div class="footer-social">
+        <a href="#" class="social-icon" aria-label="Visit concept Twitter">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 7.5c-.5.3-1.1.5-1.7.6a3.1 3.1 0 0 0-5.3 2v.6A8.8 8.8 0 0 1 5 6.9s-3 6 3.5 8.6c-1.8 1.2-3.8 1.7-5.5 1.5 6.5 3.5 14 0 14-8.1 0-.2 0-.4-.01-.6A3 3 0 0 0 18 7.5z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Visit concept Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="4"></rect>
+            <circle cx="12" cy="12" r="3.2"></circle>
+            <path d="M17.5 6.5h.01"></path>
+          </svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Visit concept GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-4 1.5-4-2-6-2m12 4v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2S17 2 15 3.7a10.3 10.3 0 0 0-6 0C7 2 6 2.1 6 2.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.6 9c0 4.5 2.7 5.7 5.5 6-.6.6-.5 1.2-.5 2V21"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+  <script src="script.js"></script>
+</body>
+
+
+</html>
+
